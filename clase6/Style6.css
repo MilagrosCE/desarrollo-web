@@ -1,33 +1,47 @@
-
-*{
-    margin:0;
-    padding:0;  
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
 body {
     height: 100vh;
+    padding: 16px;
+    gap: 16px;
+    background-color: #f9f5ed;
+    font-family: system-ui, -apple-system, sans-serif;
+
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas:
+        "a2 a1 a1"
+        "a2 a3 a4"
+        "a5 a5 a6";
+}
 
-    grid-template-areas:"nada todo todo"
-                        "nada todo todo"
-                        "nada todo todo";
-    
+section {
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #2c3527;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
 
 .articulo {
-    
     background-color: #ded65f;
-    grid-area: todo;
-
 }
-
 
 .articulo-2 {
     background-color: #6cbc85;
-    grid-area: nada;
-
 }
+
+.a1 { grid-area: a1; }
+.a2 { grid-area: a2; }
+.a3 { grid-area: a3; }
+.a4 { grid-area: a4; }
+.a5 { grid-area: a5; }
+.a6 { grid-area: a6; }
