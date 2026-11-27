@@ -1,13 +1,17 @@
-```html
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="page personal con acceso a mis trabajos prácticos.">
+    <meta name="description" content="Página personal con acceso a mis trabajos prácticos.">
 
     <title>Milagros Chaile | TPs</title>
+
+    <!-- Google Fonts: Quicksand -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -26,6 +30,7 @@
             <div class="nav-links">
                 <a href="#inicio">Inicio</a>
                 <a href="#trabajos">Mis TPs</a>
+                <a href="#contacto">Contacto</a>
             </div>
 
             <a href="#trabajos" class="nav-button">
@@ -67,8 +72,6 @@
 
             </div>
 
-
-
             <div class="hero-illustration">
 
                 <img src="https://i.pinimg.com/736x/db/45/80/db4580af57b64bcc9a12526f27c1971e.jpg" alt="Imagen de presentación de mis trabajos">
@@ -78,75 +81,70 @@
         </header>
 
 
-
         <section id="trabajos" class="section works-section">
 
             <div class="section-heading">
-
                 <div>
-
                     <span class="section-kicker">
                         ✿ MIS TPs
                     </span>
-
                     <h2>
                         Trabajos prácticos
                     </h2>
-
                 </div>
 
                 <p>
                     Elegí un trabajo para visitar cada proyecto.
                 </p>
-
             </div>
         
-            <div class="works-grid">
+            <div class="works-grid" id="contenedor-tps"></div>
 
-                <a href="TP3/tarea3.html" class="work-card card-green">
-                    <div class="card-top">
-                        <span class="work-icon">✿</span>
-                        <span class="card-number">3</span>
-                    </div>
-                    <h3>Trabajo Práctico 3</h3>
-                    <span class="card-link">Ver trabajo <b>↗</b></span>
-                </a>
+        </section>
 
-                <a href="TP4clase7/Tp4.html" class="work-card card-cream">
-                    <div class="card-top">
-                        <span class="work-icon">✿</span>
-                        <span class="card-number">4</span>
-                    </div>
-                    <h3>Trabajo Práctico 4</h3>
-                    <span class="card-link">Ver trabajo <b>↗</b></span>
-                </a>
 
-                <a href="claseTarjetas/Tarjetas.html" class="work-card card-pink">
-                    <div class="card-top">
-                        <span class="work-icon">✿</span>
-                        <span class="card-number">3</span>
-                    </div>
-                    <h3>Trabajo Práctico Tarjetas</h3>
-                    <span class="card-link">Ver trabajo <b>↗</b></span>
-                </a>
+        <section id="contacto" class="section contact-section">
 
-                <a href="clase6/Tp2.html" class="work-card card-blue">
-                    <div class="card-top">
-                        <span class="work-icon">✿</span>
-                        <span class="card-number">4</span>
-                    </div>
-                    <h3>Trabajo Práctico 2</h3>
-                    <span class="card-link">Ver trabajo <b>↗</b></span>
-                </a>
+            <div class="contact-box">
 
-                <a href="clase4/Clase4.html" class="work-card card-yellow">
-                    <div class="card-top">
-                        <span class="work-icon">✿</span>
-                        <span class="card-number">5</span>
+                <div class="contact-info">
+                    <span class="section-kicker">
+                        ✉ CONTACTO
+                    </span>
+                    <h2>
+                        Dejame un mensaje
+                    </h2>
+                    <p>
+                        ¿Tenés alguna consulta o sugerencia sobre mis trabajos prácticos? Completá el formulario y te respondo a la brevedad.
+                    </p>
+
+                    <div class="contact-image">
+                        <img src="https://i.pinimg.com/736x/b1/ee/60/b1ee6015601e4e0f01eea57971d68032.jpg" alt="Ilustración decorativa de contacto">
                     </div>
-                    <h3>Trabajo Práctico 5</h3>
-                    <span class="card-link">Ver trabajo <b>↗</b></span>
-                </a>
+                </div>
+
+                <form class="contact-form" action="#" method="POST">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí tu consulta acá..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-button form-button">
+                        Enviar mensaje
+                    </button>
+
+                </form>
 
             </div>
 
@@ -154,6 +152,31 @@
 
     </main>
 
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <strong><span class="logo-mark">✦</span> Milagros Chaile</strong>
+                <p>Estudiante de Desarrollo de Software · Desarrollo Web 2026</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#inicio">Volver arriba ↑</a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:milagros@ejemplo.com">Correo</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Milagros Chaile</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
-```

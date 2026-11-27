@@ -1,0 +1,106 @@
+:root {
+    --bg-main: #fff7fb;
+    --rosa-principal: #d4a7c1;
+    --rosa-claro: #f3dce9;
+    --rosa-oscuro: #8f5b79;
+    --texto: #302b25;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+}
+
+.principal {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    margin: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    width: 240px;
+    padding: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #fffafd,
+        var(--rosa-claro)
+    );
+
+    border: 2px solid var(--rosa-principal);
+    border-radius: 18px;
+
+    box-shadow: 0 5px 15px rgba(143, 91, 121, 0.12);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(143, 91, 121, 0.25);
+    transform: translateY(-7px);
+}
+
+.card h2 {
+    color: var(--rosa-oscuro);
+    font-size: 1.3rem;
+    margin: 12px 0;
+}
+
+.card p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.haystock {
+    color: #258342;
+    font-weight: bold;
+}
+
+.nohaystock {
+    color: #c0394b;
+    font-weight: bold;
+}
+
+.imagen {
+    width: 85%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid white;
+    box-shadow: 0 3px 10px rgba(48, 43, 37, 0.12);
+}
+
+.categoria {
+    background-color: #f8e8ef;
+    color: #a35f7d;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem !important;
+}
+
+.card button:disabled {
+    background-color: #e8e2e5;
+    color: #999;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.card button:disabled:hover {
+    background-color: #e8e2e5;
+}
