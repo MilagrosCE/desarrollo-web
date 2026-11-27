@@ -88,6 +88,7 @@ body {
     background-color: var(--green-hover);
 }
 
+
 .hero {
     min-height: 520px;
     padding: 60px 8%;
@@ -126,6 +127,7 @@ body {
     font-style: italic;
     font-weight: normal;
 }
+
 .hero p {
     font-size: 16px;
     font-weight: 500;
@@ -211,6 +213,7 @@ body {
     border-left: 2.5px solid var(--green-accent);
     padding-left: 14px;
 }
+
 .works-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -300,75 +303,6 @@ body {
     font-size: 1rem;
     line-height: 1;
 }
-
-.footer {
-    background-color: var(--hero-bg);
-    border-top: 1px solid var(--border-color);
-    padding: 50px 8% 30px;
-    margin-top: 40px;
-    color: var(--text-primary);
-}
-
-.footer-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 24px;
-    padding-bottom: 28px;
-    border-bottom: 1px solid var(--border-color);
-}
-
-.footer-brand {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.footer-brand strong {
-    font-size: 1.15rem;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.footer-brand p {
-    font-size: 0.9rem;
-    font-weight: 500;
-    color: var(--text-secondary);
-}
-
-.footer-links {
-    display: flex;
-    gap: 24px;
-}
-
-.footer-links a {
-    text-decoration: none;
-    color: var(--text-primary);
-    font-size: 0.95rem;
-    font-weight: 600;
-    transition: color 0.2s ease;
-}
-
-.footer-links a:hover {
-    color: var(--green-accent);
-}
-
-.footer-bottom {
-    max-width: 1200px;
-    margin: 20px auto 0;
-    text-align: center;
-    font-size: 0.85rem;
-    font-weight: 500;
-    color: var(--text-secondary);
-}
-
-
-
 
 .contact-section {
     padding-top: 20px;
@@ -468,4 +402,130 @@ body {
     cursor: pointer;
     font-family: "Quicksand", sans-serif;
     margin-top: 6px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--hero-bg);
+    border-top: 1px solid var(--border-color);
+    padding: 50px 8% 30px;
+    margin-top: 40px;
+    color: var(--text-primary);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footer-brand strong {
+    font-size: 1.15rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-brand p {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.footer-links {
+    display: flex;
+    gap: 24px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--green-accent);
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 20px auto 0;
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--green-dark);
+    color: white;
+    text-decoration: none;
+    display: grid;
+    place-items: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(52, 64, 46, 0.22);
+    z-index: 100;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.back-to-top:hover {
+    background-color: var(--green-hover);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 6%;
+        text-align: left;
+    }
+
+    .hero-content,
+    .hero-illustration {
+        width: 100%;
+    }
+
+    .contact-box {
+        flex-direction: column;
+        padding: 32px 24px;
+        gap: 30px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 42px;
+        height: 42px;
+    }
 }
